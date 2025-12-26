@@ -1,0 +1,43 @@
+#component {
+    background-color: antiquewhite;
+    width: 300px;
+    height: 200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+#component h2 {
+    color: red;
+}
+
+#component p {
+    color: #333;
+}
+
+#component1 {
+    width: 100%;
+    margin-top: 60px;
+    text-align: center;
+}
+
+#component1 td {
+    padding: 15px;
+    padding-left: 90px;
+}
+
+#component1 td div {
+    background-color: antiquewhite;
+    width: 180px;
+    height: 170px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#component1 h2 {
+    color:red;
+}
+
+
+

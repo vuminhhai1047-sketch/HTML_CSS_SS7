@@ -1,0 +1,70 @@
+.total {
+    background-color: rgb(215, 209, 201);
+    font-family: 'Times New Roman', Times, serif;
+    height:300px;
+    width:550px;
+    padding-top: 1px;
+    position:absolute;
+}
+
+.total h1 {
+    color:rgb(62, 62, 136);
+}
+
+
+#private {
+    font-size:large;
+}
+
+#private1 :nth-of-type(1) {
+    border:none;
+    padding: 10px 10px;
+    border-radius: 5px;
+    background-color: red;
+    color:white;
+}
+
+#private1 :nth-of-type(1):hover {
+    background-color: gold;
+    transition: 2s;
+}
+
+#private1 :nth-of-type(2) {
+    padding: 10px 10px;
+    border-radius: 5px;
+    border-color: rgb(154, 160, 160);
+    margin: 15px;
+    color:rgb(65, 65, 85);
+    background: none;
+}
+
+#private1 :nth-of-type(2):hover {
+    background: green;
+    transition: 2s;
+}
+
+#private1 {
+    padding-left: 5px;
+}
+
+#private p {
+  position: relative;     
+  padding-left: 40px;      
+  margin-bottom: 12px;
+  font-size: large;
+
+}
+
+#private p::before {
+  content: "";
+  width: 23px;
+  height: 23px;
+
+  background-image: url("https://rikkei.edu.vn/wp-content/themes/hoabinhweb-v3-154-child-theme/image/icon-check.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+
+  position: absolute;
+  left: 0;
+  top: 0;
+}
